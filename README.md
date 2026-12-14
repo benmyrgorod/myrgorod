@@ -1,4 +1,4 @@
-👋 Hi, I’m Beni Myrgorod.
+👋 Hi, I’m Benjamin Myrgorod.
 
 I’m passionate about AI systems, architecture design, and emerging computing models including quantum technologies.
 
